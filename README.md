@@ -81,6 +81,7 @@ These tables also serve as example input for the downstream analysis and plottin
 | `pindel_counts_per_sample.csv` | Per-sample indel counts from Pindel (colony data) |
 | `nanoseq_snv_calls.csv` | SNV calls from NanoSeq analysis |
 | `ref_SBS_signatures_incl_hspc.txt` | Reference SBS signature file used for signature fitting, provided by Lucca Derks / Ruben van Boxtel lab  |
+| `ref_SBS_signatures_HSPC_SBS5_combined.txt` | Reference SBS signature file used for signature fitting, with HSPC and SBS5 signatures combined  |
 
 ---
 
